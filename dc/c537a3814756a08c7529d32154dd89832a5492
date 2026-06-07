@@ -1,0 +1,56 @@
+novels/claristya/peta.md
+  fd261fe532678dd6 1-288
+CLAUDE.md
+  fd261fe532678dd6 1-88
+novels/claristya/chapters/melodium-03-draft.md
+  fd261fe532678dd6 1-329
+novels/claristya/chapters/melodium-05-draft.md
+  fd261fe532678dd6 1-447
+novels/claristya/worldbuilding.md
+  fd261fe532678dd6 1-206
+novels/claristya/arc-planning.md
+  fd261fe532678dd6 1-247
+novels/claristya/chapters/melodium-01-revisi-draft.md
+  fd261fe532678dd6 1-387
+novels/claristya/chapters/melodium-02.md
+  fd261fe532678dd6 1-164
+novels/claristya/synopsis.md
+  fd261fe532678dd6 1-180
+novels/claristya/characters.md
+  fd261fe532678dd6 1-228
+novels/claristya/chapters/melodium-02-draft.md
+  fd261fe532678dd6 1-201
+novels/claristya/chapters/melodium-01.md
+  h_1290eaa853eb72 8,16-19,21-27,29-39,41,43-45,47,49-53,55-65,67,69-71,73,75,77,79,81,83,85,87,89,91,93,95,97,99-113,115-121,123,125,127-131,133,135-137,139
+  fd261fe532678dd6 1-7,9-15,20,28,40,42,46,48,54,66,68,72,74,76,78,80,82,84,86,88,90,92,94,96,98,114,122,124,126,132,134,138,140-444
+novels/claristya/chapters/melodium-04-draft.md
+  fd261fe532678dd6 1-331
+novels/claristya/chapters/melodium-06-draft.md
+  fd261fe532678dd6 1-344
+novels/claristya/chapters/melodium-03.md
+  fd261fe532678dd6 1-276
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.3",
+  "base_commit_sha": "dcc537a3814756a08c7529d32154dd89832a5492",
+  "prompts": {
+    "fd261fe532678dd6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e1a796e4-73ed-4b2e-9d4b-25ef11746994",
+        "model": "claude-opus-4-7"
+      },
+      "human_author": "insomnius <awc.aliana@gmail.com>",
+      "total_additions": 4674,
+      "total_deletions": 638,
+      "accepted_lines": 4065,
+      "overriden_lines": 2
+    }
+  },
+  "humans": {
+    "h_1290eaa853eb72": {
+      "author": "insomnius"
+    }
+  }
+}
